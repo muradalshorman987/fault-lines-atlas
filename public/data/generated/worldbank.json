@@ -3,7 +3,7 @@
   "name": "World Bank",
   "licence": "CC BY 4.0",
   "url": "https://data.worldbank.org/",
-  "fetchedAt": "2026-11-02T13:59:06.435Z",
+  "fetchedAt": "2026-12-21T13:17:44.030Z",
   "keys": "iso3",
   "citation": "World Bank, World Development Indicators (SP.POP.TOTL, NY.GDP.MKTP.CD, NY.GDP.PCAP.CD), via the Indicators API v2.",
   "indicators": {
@@ -27,9 +27,9 @@
       "gdpPerCapita": { "value": 416.87, "year": 2024 }
     },
     "ALB": {
-      "population": { "value": 2349580, "year": 2025 },
-      "gdp": { "value": 30540188271, "year": 2025 },
-      "gdpPerCapita": { "value": 12998.15, "year": 2025 }
+      "population": { "value": 2349622, "year": 2025 },
+      "gdp": { "value": 30511562039, "year": 2025 },
+      "gdpPerCapita": { "value": 12985.73, "year": 2025 }
     },
     "DZA": {
       "population": { "value": 47435312, "year": 2025 },
@@ -43,58 +43,58 @@
     },
     "AND": {
       "population": { "value": 82904, "year": 2025 },
-      "gdp": { "value": 4500982732, "year": 2025 },
-      "gdpPerCapita": { "value": 54291.5, "year": 2025 }
+      "gdp": { "value": 4571685777, "year": 2025 },
+      "gdpPerCapita": { "value": 55144.33, "year": 2025 }
     },
     "AGO": {
       "population": { "value": 39040039, "year": 2025 },
-      "gdp": { "value": 122174889424, "year": 2025 },
-      "gdpPerCapita": { "value": 3129.48, "year": 2025 }
+      "gdp": { "value": 121273965487, "year": 2025 },
+      "gdpPerCapita": { "value": 3106.4, "year": 2025 }
     },
     "ATG": {
       "population": { "value": 94209, "year": 2025 },
-      "gdp": { "value": 2338196296, "year": 2025 },
-      "gdpPerCapita": { "value": 24819.25, "year": 2025 }
+      "gdp": { "value": 2249425926, "year": 2025 },
+      "gdpPerCapita": { "value": 23876.97, "year": 2025 }
     },
     "ARG": {
       "population": { "value": 45851378, "year": 2025 },
-      "gdp": { "value": 683097891619, "year": 2025 },
-      "gdpPerCapita": { "value": 14898.09, "year": 2025 }
+      "gdp": { "value": 685206867644, "year": 2025 },
+      "gdpPerCapita": { "value": 14944.08, "year": 2025 }
     },
     "ARM": {
-      "population": { "value": 3086700, "year": 2025 },
-      "gdp": { "value": 29243452882, "year": 2025 },
-      "gdpPerCapita": { "value": 9474.02, "year": 2025 }
+      "population": { "value": 3086600, "year": 2025 },
+      "gdp": { "value": 29308526136, "year": 2025 },
+      "gdpPerCapita": { "value": 9495.41, "year": 2025 }
     },
     "ABW": {
-      "population": { "value": 108785, "year": 2025 },
-      "gdp": { "value": 4167588070, "year": 2024 },
-      "gdpPerCapita": { "value": 38590.57, "year": 2024 }
+      "population": { "value": 109545, "year": 2025 },
+      "gdp": { "value": 4358268325, "year": 2025 },
+      "gdpPerCapita": { "value": 39785.19, "year": 2025 }
     },
     "AUS": {
-      "population": { "value": 27614411, "year": 2025 },
-      "gdp": { "value": 1798518933689, "year": 2025 },
-      "gdpPerCapita": { "value": 65129.72, "year": 2025 }
+      "population": { "value": 27611026, "year": 2025 },
+      "gdp": { "value": 1804898443664, "year": 2025 },
+      "gdpPerCapita": { "value": 65368.76, "year": 2025 }
     },
     "AUT": {
-      "population": { "value": 9208163, "year": 2025 },
-      "gdp": { "value": 579470021095, "year": 2025 },
-      "gdpPerCapita": { "value": 62930.04, "year": 2025 }
+      "population": { "value": 9206585, "year": 2025 },
+      "gdp": { "value": 585552838971, "year": 2025 },
+      "gdpPerCapita": { "value": 63601.52, "year": 2025 }
     },
     "AZE": {
-      "population": { "value": 10246996, "year": 2025 },
+      "population": { "value": 10243620, "year": 2025 },
       "gdp": { "value": 75937647059, "year": 2025 },
-      "gdpPerCapita": { "value": 7410.72, "year": 2025 }
+      "gdpPerCapita": { "value": 7413.17, "year": 2025 }
     },
     "BHS": {
       "population": { "value": 403033, "year": 2025 },
-      "gdp": { "value": 15832800000, "year": 2024 },
-      "gdpPerCapita": { "value": 39455.45, "year": 2024 }
+      "gdp": { "value": 17218700000, "year": 2025 },
+      "gdpPerCapita": { "value": 42722.8, "year": 2025 }
     },
     "BHR": {
-      "population": { "value": 1600366, "year": 2025 },
+      "population": { "value": 1603260, "year": 2025 },
       "gdp": { "value": 48965725532, "year": 2025 },
-      "gdpPerCapita": { "value": 30596.58, "year": 2025 }
+      "gdpPerCapita": { "value": 30541.35, "year": 2025 }
     },
     "BGD": {
       "population": { "value": 175686899, "year": 2025 },
@@ -107,34 +107,34 @@
       "gdpPerCapita": { "value": 28364.82, "year": 2025 }
     },
     "BLR": {
-      "population": { "value": 9085991, "year": 2025 },
+      "population": { "value": 9082690, "year": 2025 },
       "gdp": { "value": 93397215864, "year": 2025 },
-      "gdpPerCapita": { "value": 10279.25, "year": 2025 }
+      "gdpPerCapita": { "value": 10282.99, "year": 2025 }
     },
     "BEL": {
-      "population": { "value": 11941781, "year": 2025 },
+      "population": { "value": 11919402, "year": 2025 },
       "gdp": { "value": 725466462860, "year": 2025 },
-      "gdpPerCapita": { "value": 60750.27, "year": 2025 }
+      "gdpPerCapita": { "value": 60864.33, "year": 2025 }
     },
     "BLZ": {
       "population": { "value": 422924, "year": 2025 },
-      "gdp": { "value": 3326500000, "year": 2025 },
-      "gdpPerCapita": { "value": 7865.48, "year": 2025 }
+      "gdp": { "value": 3334451638, "year": 2025 },
+      "gdpPerCapita": { "value": 7884.28, "year": 2025 }
     },
     "BEN": {
       "population": { "value": 14814460, "year": 2025 },
-      "gdp": { "value": 24566420904, "year": 2025 },
-      "gdpPerCapita": { "value": 1658.27, "year": 2025 }
+      "gdp": { "value": 29088701136, "year": 2025 },
+      "gdpPerCapita": { "value": 1963.53, "year": 2025 }
     },
     "BMU": {
       "population": { "value": 64555, "year": 2025 },
-      "gdp": { "value": 9194499000, "year": 2024 },
-      "gdpPerCapita": { "value": 142250.43, "year": 2024 }
+      "gdp": { "value": 9420000000, "year": 2025 },
+      "gdpPerCapita": { "value": 145922.08, "year": 2025 }
     },
     "BTN": {
       "population": { "value": 796682, "year": 2025 },
-      "gdp": { "value": 3579320145, "year": 2025 },
-      "gdpPerCapita": { "value": 4492.78, "year": 2025 }
+      "gdp": { "value": 3654054510, "year": 2025 },
+      "gdpPerCapita": { "value": 4586.59, "year": 2025 }
     },
     "BOL": {
       "population": { "value": 12581843, "year": 2025 },
@@ -143,13 +143,13 @@
     },
     "BIH": {
       "population": { "value": 3140095, "year": 2025 },
-      "gdp": { "value": 32599982936, "year": 2025 },
-      "gdpPerCapita": { "value": 10381.85, "year": 2025 }
+      "gdp": { "value": 33509972470, "year": 2025 },
+      "gdpPerCapita": { "value": 10671.64, "year": 2025 }
     },
     "BWA": {
       "population": { "value": 2562122, "year": 2025 },
-      "gdp": { "value": 19928479839, "year": 2025 },
-      "gdpPerCapita": { "value": 7778.12, "year": 2025 }
+      "gdp": { "value": 19926211679, "year": 2025 },
+      "gdpPerCapita": { "value": 7777.23, "year": 2025 }
     },
     "BRA": {
       "population": { "value": 212812405, "year": 2025 },
@@ -159,13 +159,13 @@
     "VGB": { "population": { "value": 39732, "year": 2025 } },
     "BRN": {
       "population": { "value": 466330, "year": 2025 },
-      "gdp": { "value": 15031980994, "year": 2025 },
-      "gdpPerCapita": { "value": 32234.64, "year": 2025 }
+      "gdp": { "value": 14997074782, "year": 2025 },
+      "gdpPerCapita": { "value": 32159.79, "year": 2025 }
     },
     "BGR": {
-      "population": { "value": 6433302, "year": 2025 },
-      "gdp": { "value": 130777235530, "year": 2025 },
-      "gdpPerCapita": { "value": 20328.17, "year": 2025 }
+      "population": { "value": 6430284, "year": 2025 },
+      "gdp": { "value": 131374927524, "year": 2025 },
+      "gdpPerCapita": { "value": 20430.66, "year": 2025 }
     },
     "BFA": {
       "population": { "value": 24074580, "year": 2025 },
@@ -174,8 +174,8 @@
     },
     "BDI": {
       "population": { "value": 14390003, "year": 2025 },
-      "gdp": { "value": 3364713864, "year": 2025 },
-      "gdpPerCapita": { "value": 233.82, "year": 2025 }
+      "gdp": { "value": 3652227649, "year": 2025 },
+      "gdpPerCapita": { "value": 253.8, "year": 2025 }
     },
     "CPV": {
       "population": { "value": 527326, "year": 2025 },
@@ -189,28 +189,28 @@
     },
     "CMR": {
       "population": { "value": 29879337, "year": 2025 },
-      "gdp": { "value": 58933453924, "year": 2025 },
-      "gdpPerCapita": { "value": 1972.38, "year": 2025 }
+      "gdp": { "value": 59240956794, "year": 2025 },
+      "gdpPerCapita": { "value": 1982.67, "year": 2025 }
     },
     "CAN": {
       "population": { "value": 41651653, "year": 2025 },
-      "gdp": { "value": 2319899772426, "year": 2025 },
-      "gdpPerCapita": { "value": 55697.66, "year": 2025 }
+      "gdp": { "value": 2321181506742, "year": 2025 },
+      "gdpPerCapita": { "value": 55728.44, "year": 2025 }
     },
     "CYM": {
       "population": { "value": 75844, "year": 2025 },
-      "gdp": { "value": 7765336505, "year": 2024 },
-      "gdpPerCapita": { "value": 104292.9, "year": 2024 }
+      "gdp": { "value": 8116592466, "year": 2025 },
+      "gdpPerCapita": { "value": 107016.94, "year": 2025 }
     },
     "CAF": {
       "population": { "value": 5513282, "year": 2025 },
-      "gdp": { "value": 3066109226, "year": 2025 },
-      "gdpPerCapita": { "value": 556.13, "year": 2025 }
+      "gdp": { "value": 4816325531, "year": 2025 },
+      "gdpPerCapita": { "value": 873.59, "year": 2025 }
     },
     "TCD": {
       "population": { "value": 21003705, "year": 2025 },
-      "gdp": { "value": 21472835225, "year": 2025 },
-      "gdpPerCapita": { "value": 1022.34, "year": 2025 }
+      "gdp": { "value": 21465515793, "year": 2025 },
+      "gdpPerCapita": { "value": 1021.99, "year": 2025 }
     },
     "CHL": {
       "population": { "value": 19859921, "year": 2025 },
@@ -224,18 +224,18 @@
     },
     "COL": {
       "population": { "value": 53425635, "year": 2025 },
-      "gdp": { "value": 457410034203, "year": 2025 },
-      "gdpPerCapita": { "value": 8561.62, "year": 2025 }
+      "gdp": { "value": 457095462916, "year": 2025 },
+      "gdpPerCapita": { "value": 8555.73, "year": 2025 }
     },
     "COM": {
       "population": { "value": 882847, "year": 2025 },
-      "gdp": { "value": 1814920856, "year": 2025 },
-      "gdpPerCapita": { "value": 2055.76, "year": 2025 }
+      "gdp": { "value": 1795766564, "year": 2025 },
+      "gdpPerCapita": { "value": 2034.06, "year": 2025 }
     },
     "COD": {
       "population": { "value": 112832473, "year": 2025 },
-      "gdp": { "value": 91030531317, "year": 2025 },
-      "gdpPerCapita": { "value": 806.78, "year": 2025 }
+      "gdp": { "value": 92833570213, "year": 2025 },
+      "gdpPerCapita": { "value": 822.76, "year": 2025 }
     },
     "COG": {
       "population": { "value": 6484437, "year": 2025 },
@@ -253,9 +253,9 @@
       "gdpPerCapita": { "value": 3050.1, "year": 2025 }
     },
     "HRV": {
-      "population": { "value": 3876200, "year": 2025 },
-      "gdp": { "value": 105060182186, "year": 2025 },
-      "gdpPerCapita": { "value": 27103.91, "year": 2025 }
+      "population": { "value": 3874993, "year": 2025 },
+      "gdp": { "value": 106247911304, "year": 2025 },
+      "gdpPerCapita": { "value": 27418.87, "year": 2025 }
     },
     "CUB": {
       "population": { "value": 10937203, "year": 2025 },
@@ -263,34 +263,34 @@
       "gdpPerCapita": { "value": 9605.28, "year": 2020 }
     },
     "CUW": {
-      "population": { "value": 156263, "year": 2025 },
-      "gdp": { "value": 3561178212, "year": 2024 },
-      "gdpPerCapita": { "value": 22832.9, "year": 2024 }
+      "population": { "value": 157060, "year": 2025 },
+      "gdp": { "value": 3820443873, "year": 2025 },
+      "gdpPerCapita": { "value": 24324.74, "year": 2025 }
     },
     "CYP": {
       "population": { "value": 1370754, "year": 2025 },
-      "gdp": { "value": 41225787247, "year": 2025 },
-      "gdpPerCapita": { "value": 41783.09, "year": 2025 }
+      "gdp": { "value": 43294241720, "year": 2025 },
+      "gdpPerCapita": { "value": 43879.51, "year": 2025 }
     },
     "CZE": {
-      "population": { "value": 10886878, "year": 2025 },
+      "population": { "value": 10912670, "year": 2025 },
       "gdp": { "value": 391026962800, "year": 2025 },
-      "gdpPerCapita": { "value": 35917.27, "year": 2025 }
+      "gdpPerCapita": { "value": 35832.38, "year": 2025 }
     },
     "DNK": {
       "population": { "value": 6009169, "year": 2025 },
-      "gdp": { "value": 462526660468, "year": 2025 },
-      "gdpPerCapita": { "value": 76970.15, "year": 2025 }
+      "gdp": { "value": 470948359667, "year": 2025 },
+      "gdpPerCapita": { "value": 78371.63, "year": 2025 }
     },
     "DJI": {
       "population": { "value": 1184076, "year": 2025 },
-      "gdp": { "value": 4624533092, "year": 2025 },
-      "gdpPerCapita": { "value": 3905.6, "year": 2025 }
+      "gdp": { "value": 4489378395, "year": 2025 },
+      "gdpPerCapita": { "value": 3791.46, "year": 2025 }
     },
     "DMA": {
       "population": { "value": 65871, "year": 2025 },
-      "gdp": { "value": 723859259, "year": 2025 },
-      "gdpPerCapita": { "value": 10989.04, "year": 2025 }
+      "gdp": { "value": 738200000, "year": 2025 },
+      "gdpPerCapita": { "value": 11206.75, "year": 2025 }
     },
     "DOM": {
       "population": { "value": 11520487, "year": 2025 },
@@ -304,7 +304,7 @@
     },
     "EGY": {
       "population": { "value": 118365995, "year": 2025 },
-      "gdp": { "value": 365254630180, "year": 2025 },
+      "gdp": { "value": 365254631391, "year": 2025 },
       "gdpPerCapita": { "value": 3085.81, "year": 2025 }
     },
     "SLV": {
@@ -323,74 +323,74 @@
       "gdpPerCapita": { "value": 688.68, "year": 2011 }
     },
     "EST": {
-      "population": { "value": 1366475, "year": 2025 },
-      "gdp": { "value": 47030833799, "year": 2025 },
-      "gdpPerCapita": { "value": 34417.63, "year": 2025 }
+      "population": { "value": 1365370, "year": 2025 },
+      "gdp": { "value": 47317799796, "year": 2025 },
+      "gdpPerCapita": { "value": 34655.66, "year": 2025 }
     },
     "SWZ": {
       "population": { "value": 1256174, "year": 2025 },
-      "gdp": { "value": 5160679613, "year": 2025 },
-      "gdpPerCapita": { "value": 4108.25, "year": 2025 }
+      "gdp": { "value": 5400996516, "year": 2025 },
+      "gdpPerCapita": { "value": 4299.56, "year": 2025 }
     },
     "ETH": {
       "population": { "value": 135472051, "year": 2025 },
-      "gdp": { "value": 126358758448, "year": 2025 },
+      "gdp": { "value": 126358758692, "year": 2025 },
       "gdpPerCapita": { "value": 932.73, "year": 2025 }
     },
     "FRO": {
-      "population": { "value": 54900, "year": 2025 },
-      "gdp": { "value": 4052937170, "year": 2024 },
-      "gdpPerCapita": { "value": 74175.28, "year": 2024 }
+      "population": { "value": 54862, "year": 2025 },
+      "gdp": { "value": 4452035448, "year": 2025 },
+      "gdpPerCapita": { "value": 81149.71, "year": 2025 }
     },
     "FJI": {
       "population": { "value": 933154, "year": 2025 },
-      "gdp": { "value": 6198013062, "year": 2025 },
-      "gdpPerCapita": { "value": 6642, "year": 2025 }
+      "gdp": { "value": 6175050853, "year": 2025 },
+      "gdpPerCapita": { "value": 6617.4, "year": 2025 }
     },
     "FIN": {
-      "population": { "value": 5646436, "year": 2025 },
-      "gdp": { "value": 317039368820, "year": 2025 },
-      "gdpPerCapita": { "value": 56148.58, "year": 2025 }
+      "population": { "value": 5644426, "year": 2025 },
+      "gdp": { "value": 318410038365, "year": 2025 },
+      "gdpPerCapita": { "value": 56411.41, "year": 2025 }
     },
     "FRA": {
-      "population": { "value": 68720337, "year": 2025 },
-      "gdp": { "value": 3366315927447, "year": 2025 },
-      "gdpPerCapita": { "value": 48985.73, "year": 2025 }
+      "population": { "value": 68997455, "year": 2025 },
+      "gdp": { "value": 3379842729587, "year": 2025 },
+      "gdpPerCapita": { "value": 48985.03, "year": 2025 }
     },
     "PYF": {
       "population": { "value": 282465, "year": 2025 },
-      "gdp": { "value": 6323716355, "year": 2024 },
-      "gdpPerCapita": { "value": 22439.88, "year": 2024 }
+      "gdp": { "value": 6888999319, "year": 2025 },
+      "gdpPerCapita": { "value": 24388.86, "year": 2025 }
     },
     "GAB": {
       "population": { "value": 2593130, "year": 2025 },
-      "gdp": { "value": 21427119323, "year": 2025 },
-      "gdpPerCapita": { "value": 8263.03, "year": 2025 }
+      "gdp": { "value": 23752244220, "year": 2025 },
+      "gdpPerCapita": { "value": 9159.68, "year": 2025 }
     },
     "GMB": {
       "population": { "value": 2822093, "year": 2025 },
-      "gdp": { "value": 2593673988, "year": 2025 },
-      "gdpPerCapita": { "value": 919.06, "year": 2025 }
+      "gdp": { "value": 2801736135, "year": 2025 },
+      "gdpPerCapita": { "value": 992.79, "year": 2025 }
     },
     "GEO": {
       "population": { "value": 3935766, "year": 2025 },
-      "gdp": { "value": 38143612855, "year": 2025 },
-      "gdpPerCapita": { "value": 9691.53, "year": 2025 }
+      "gdp": { "value": 39536648804, "year": 2025 },
+      "gdpPerCapita": { "value": 10045.48, "year": 2025 }
     },
     "DEU": {
-      "population": { "value": 83491249, "year": 2025 },
-      "gdp": { "value": 5050922925047, "year": 2025 },
-      "gdpPerCapita": { "value": 60496.44, "year": 2025 }
+      "population": { "value": 83522129, "year": 2025 },
+      "gdp": { "value": 5118495916655, "year": 2025 },
+      "gdpPerCapita": { "value": 61283.11, "year": 2025 }
     },
     "GHA": {
       "population": { "value": 35064272, "year": 2025 },
-      "gdp": { "value": 114209905279, "year": 2025 },
+      "gdp": { "value": 114209908310, "year": 2025 },
       "gdpPerCapita": { "value": 3257.16, "year": 2025 }
     },
     "GRC": {
-      "population": { "value": 10413962, "year": 2025 },
+      "population": { "value": 10369461, "year": 2025 },
       "gdp": { "value": 280635521324, "year": 2025 },
-      "gdpPerCapita": { "value": 26948.01, "year": 2025 }
+      "gdpPerCapita": { "value": 27063.66, "year": 2025 }
     },
     "GRL": {
       "population": { "value": 56831, "year": 2025 },
@@ -399,8 +399,8 @@
     },
     "GRD": {
       "population": { "value": 117303, "year": 2025 },
-      "gdp": { "value": 1420173229, "year": 2025 },
-      "gdpPerCapita": { "value": 12106.88, "year": 2025 }
+      "gdp": { "value": 1460345626, "year": 2025 },
+      "gdpPerCapita": { "value": 12449.35, "year": 2025 }
     },
     "GUM": {
       "population": { "value": 168999, "year": 2025 },
@@ -414,22 +414,22 @@
     },
     "GIN": {
       "population": { "value": 15099727, "year": 2025 },
-      "gdp": { "value": 28346024753, "year": 2025 },
-      "gdpPerCapita": { "value": 1877.25, "year": 2025 }
+      "gdp": { "value": 42451085900, "year": 2025 },
+      "gdpPerCapita": { "value": 2811.38, "year": 2025 }
     },
     "GNB": {
       "population": { "value": 2249515, "year": 2025 },
-      "gdp": { "value": 2527930273, "year": 2025 },
-      "gdpPerCapita": { "value": 1123.77, "year": 2025 }
+      "gdp": { "value": 2525431818, "year": 2025 },
+      "gdpPerCapita": { "value": 1122.66, "year": 2025 }
     },
     "GUY": {
       "population": { "value": 835986, "year": 2025 },
-      "gdp": { "value": 27097477218, "year": 2025 },
-      "gdpPerCapita": { "value": 32413.79, "year": 2025 }
+      "gdp": { "value": 26764944844, "year": 2025 },
+      "gdpPerCapita": { "value": 32016.02, "year": 2025 }
     },
     "HTI": {
       "population": { "value": 11906095, "year": 2025 },
-      "gdp": { "value": 32077278409, "year": 2025 },
+      "gdp": { "value": 32077278491, "year": 2025 },
       "gdpPerCapita": { "value": 2694.19, "year": 2025 }
     },
     "HND": {
@@ -439,43 +439,43 @@
     },
     "HKG": {
       "population": { "value": 7498900, "year": 2025 },
-      "gdp": { "value": 427310315922, "year": 2025 },
-      "gdpPerCapita": { "value": 56983.07, "year": 2025 }
+      "gdp": { "value": 427062659202, "year": 2025 },
+      "gdpPerCapita": { "value": 56950.04, "year": 2025 }
     },
     "HUN": {
-      "population": { "value": 9514251, "year": 2025 },
+      "population": { "value": 9513965, "year": 2025 },
       "gdp": { "value": 246490213513, "year": 2025 },
-      "gdpPerCapita": { "value": 25907.47, "year": 2025 }
+      "gdpPerCapita": { "value": 25908.25, "year": 2025 }
     },
     "ISL": {
-      "population": { "value": 392404, "year": 2025 },
-      "gdp": { "value": 38582528789, "year": 2025 },
-      "gdpPerCapita": { "value": 98323.48, "year": 2025 }
+      "population": { "value": 391884, "year": 2025 },
+      "gdp": { "value": 38470520938, "year": 2025 },
+      "gdpPerCapita": { "value": 98168.13, "year": 2025 }
     },
     "IND": {
       "population": { "value": 1463865525, "year": 2025 },
-      "gdp": { "value": 3956067115772, "year": 2025 },
-      "gdpPerCapita": { "value": 2702.48, "year": 2025 }
+      "gdp": { "value": 3908963178796, "year": 2025 },
+      "gdpPerCapita": { "value": 2670.3, "year": 2025 }
     },
     "IDN": {
       "population": { "value": 285721236, "year": 2025 },
-      "gdp": { "value": 1445642584164, "year": 2025 },
+      "gdp": { "value": 1445642584145, "year": 2025 },
       "gdpPerCapita": { "value": 5059.63, "year": 2025 }
     },
     "IRN": {
       "population": { "value": 92417681, "year": 2025 },
-      "gdp": { "value": 362682115433, "year": 2025 },
-      "gdpPerCapita": { "value": 3924.38, "year": 2025 }
+      "gdp": { "value": 443227989277, "year": 2025 },
+      "gdpPerCapita": { "value": 4795.92, "year": 2025 }
     },
     "IRQ": {
       "population": { "value": 47020774, "year": 2025 },
-      "gdp": { "value": 254367293538, "year": 2025 },
-      "gdpPerCapita": { "value": 5409.68, "year": 2025 }
+      "gdp": { "value": 229225210892, "year": 2025 },
+      "gdpPerCapita": { "value": 4874.98, "year": 2025 }
     },
     "IRL": {
-      "population": { "value": 5484367, "year": 2025 },
-      "gdp": { "value": 721701359046, "year": 2025 },
-      "gdpPerCapita": { "value": 131592.46, "year": 2025 }
+      "population": { "value": 5475422, "year": 2025 },
+      "gdp": { "value": 680748080792, "year": 2025 },
+      "gdpPerCapita": { "value": 124327.97, "year": 2025 }
     },
     "IMN": {
       "population": { "value": 84118, "year": 2025 },
@@ -484,13 +484,13 @@
     },
     "ISR": {
       "population": { "value": 10122800, "year": 2025 },
-      "gdp": { "value": 610777842874, "year": 2025 },
-      "gdpPerCapita": { "value": 60336.85, "year": 2025 }
+      "gdp": { "value": 616594871569, "year": 2025 },
+      "gdpPerCapita": { "value": 60911.49, "year": 2025 }
     },
     "ITA": {
-      "population": { "value": 58915656, "year": 2025 },
-      "gdp": { "value": 2551556954100, "year": 2025 },
-      "gdpPerCapita": { "value": 43308.64, "year": 2025 }
+      "population": { "value": 58943146, "year": 2025 },
+      "gdp": { "value": 2559414630840, "year": 2025 },
+      "gdpPerCapita": { "value": 43421.75, "year": 2025 }
     },
     "JAM": {
       "population": { "value": 2837077, "year": 2025 },
@@ -509,8 +509,8 @@
     },
     "KAZ": {
       "population": { "value": 20843754, "year": 2025 },
-      "gdp": { "value": 306239209650, "year": 2025 },
-      "gdpPerCapita": { "value": 14692.13, "year": 2025 }
+      "gdp": { "value": 306329810665, "year": 2025 },
+      "gdpPerCapita": { "value": 14696.48, "year": 2025 }
     },
     "KEN": {
       "population": { "value": 57532493, "year": 2025 },
@@ -519,19 +519,19 @@
     },
     "KIR": {
       "population": { "value": 136488, "year": 2025 },
-      "gdp": { "value": 349227254, "year": 2025 },
-      "gdpPerCapita": { "value": 2558.67, "year": 2025 }
+      "gdp": { "value": 382771503, "year": 2025 },
+      "gdpPerCapita": { "value": 2804.43, "year": 2025 }
     },
     "PRK": { "population": { "value": 26571036, "year": 2025 } },
     "KOR": {
       "population": { "value": 51684564, "year": 2025 },
-      "gdp": { "value": 1872374961553, "year": 2025 },
-      "gdpPerCapita": { "value": 36226.97, "year": 2025 }
+      "gdp": { "value": 1881747723984, "year": 2025 },
+      "gdpPerCapita": { "value": 36408.31, "year": 2025 }
     },
     "KOS": {
-      "population": { "value": 1576876, "year": 2025 },
-      "gdp": { "value": 12456403307, "year": 2025 },
-      "gdpPerCapita": { "value": 7899.42, "year": 2025 }
+      "population": { "value": 1583956, "year": 2025 },
+      "gdp": { "value": 12481308384, "year": 2025 },
+      "gdpPerCapita": { "value": 7879.83, "year": 2025 }
     },
     "KWT": {
       "population": { "value": 4865298, "year": 2025 },
@@ -545,143 +545,143 @@
     },
     "LAO": {
       "population": { "value": 7873046, "year": 2025 },
-      "gdp": { "value": 18302970219, "year": 2025 },
+      "gdp": { "value": 18302970218, "year": 2025 },
       "gdpPerCapita": { "value": 2324.76, "year": 2025 }
     },
     "LVA": {
-      "population": { "value": 1847785, "year": 2025 },
-      "gdp": { "value": 48618869160, "year": 2025 },
-      "gdpPerCapita": { "value": 26311.97, "year": 2025 }
+      "population": { "value": 1852831, "year": 2025 },
+      "gdp": { "value": 49328176525, "year": 2025 },
+      "gdpPerCapita": { "value": 26623.14, "year": 2025 }
     },
     "LBN": {
       "population": { "value": 5849421, "year": 2025 },
-      "gdp": { "value": 25971643441, "year": 2024 },
-      "gdpPerCapita": { "value": 4473.27, "year": 2024 }
+      "gdp": { "value": 36878382492, "year": 2025 },
+      "gdpPerCapita": { "value": 6304.62, "year": 2025 }
     },
     "LSO": {
       "population": { "value": 2363325, "year": 2025 },
-      "gdp": { "value": 2573572920, "year": 2025 },
-      "gdpPerCapita": { "value": 1088.96, "year": 2025 }
+      "gdp": { "value": 2518975653, "year": 2025 },
+      "gdpPerCapita": { "value": 1065.86, "year": 2025 }
     },
     "LBR": {
       "population": { "value": 5731206, "year": 2025 },
-      "gdp": { "value": 5245938900, "year": 2025 },
-      "gdpPerCapita": { "value": 915.33, "year": 2025 }
+      "gdp": { "value": 5216000000, "year": 2025 },
+      "gdpPerCapita": { "value": 910.11, "year": 2025 }
     },
     "LBY": {
       "population": { "value": 7458555, "year": 2025 },
-      "gdp": { "value": 48098909614, "year": 2025 },
-      "gdpPerCapita": { "value": 6448.82, "year": 2025 }
+      "gdp": { "value": 44553798502, "year": 2025 },
+      "gdpPerCapita": { "value": 5973.52, "year": 2025 }
     },
     "LIE": {
-      "population": { "value": 41024, "year": 2025 },
+      "population": { "value": 41057, "year": 2025 },
       "gdp": { "value": 8905764270, "year": 2024 },
-      "gdpPerCapita": { "value": 220167.23, "year": 2024 }
+      "gdpPerCapita": { "value": 220161.78, "year": 2024 }
     },
     "LTU": {
-      "population": { "value": 2888774, "year": 2025 },
-      "gdp": { "value": 95210150818, "year": 2025 },
-      "gdpPerCapita": { "value": 32958.67, "year": 2025 }
+      "population": { "value": 2889128, "year": 2025 },
+      "gdp": { "value": 96175331565, "year": 2025 },
+      "gdpPerCapita": { "value": 33288.71, "year": 2025 }
     },
     "LUX": {
-      "population": { "value": 686970, "year": 2025 },
+      "population": { "value": 686466, "year": 2025 },
       "gdp": { "value": 101157829491, "year": 2025 },
-      "gdpPerCapita": { "value": 147252.18, "year": 2025 }
+      "gdpPerCapita": { "value": 147360.29, "year": 2025 }
     },
     "MAC": {
       "population": { "value": 685900, "year": 2025 },
-      "gdp": { "value": 52061007670, "year": 2025 },
-      "gdpPerCapita": { "value": 75901.75, "year": 2025 }
+      "gdp": { "value": 51640823382, "year": 2025 },
+      "gdpPerCapita": { "value": 75289.14, "year": 2025 }
     },
     "MDG": {
       "population": { "value": 32740678, "year": 2025 },
-      "gdp": { "value": 19620352036, "year": 2025 },
-      "gdpPerCapita": { "value": 599.27, "year": 2025 }
+      "gdp": { "value": 19478810486, "year": 2025 },
+      "gdpPerCapita": { "value": 594.94, "year": 2025 }
     },
     "MWI": {
       "population": { "value": 22216120, "year": 2025 },
-      "gdp": { "value": 14918276698, "year": 2025 },
-      "gdpPerCapita": { "value": 671.51, "year": 2025 }
+      "gdp": { "value": 14139877625, "year": 2025 },
+      "gdpPerCapita": { "value": 636.47, "year": 2025 }
     },
     "MYS": {
       "population": { "value": 35977838, "year": 2025 },
-      "gdp": { "value": 472193128645, "year": 2025 },
-      "gdpPerCapita": { "value": 13124.56, "year": 2025 }
+      "gdp": { "value": 472730756807, "year": 2025 },
+      "gdpPerCapita": { "value": 13139.5, "year": 2025 }
     },
     "MDV": {
       "population": { "value": 529676, "year": 2025 },
-      "gdp": { "value": 7741066861, "year": 2025 },
-      "gdpPerCapita": { "value": 14614.72, "year": 2025 }
+      "gdp": { "value": 7742275185, "year": 2025 },
+      "gdpPerCapita": { "value": 14617, "year": 2025 }
     },
     "MLI": {
       "population": { "value": 25198821, "year": 2025 },
-      "gdp": { "value": 30069148581, "year": 2025 },
-      "gdpPerCapita": { "value": 1193.28, "year": 2025 }
+      "gdp": { "value": 30134169939, "year": 2025 },
+      "gdpPerCapita": { "value": 1195.86, "year": 2025 }
     },
     "MLT": {
-      "population": { "value": 579704, "year": 2025 },
-      "gdp": { "value": 27771821561, "year": 2025 },
-      "gdpPerCapita": { "value": 47906.9, "year": 2025 }
+      "population": { "value": 581252, "year": 2025 },
+      "gdp": { "value": 27898853474, "year": 2025 },
+      "gdpPerCapita": { "value": 47997.86, "year": 2025 }
     },
     "MHL": {
       "population": { "value": 36282, "year": 2025 },
-      "gdp": { "value": 308000000, "year": 2025 },
-      "gdpPerCapita": { "value": 8489.06, "year": 2025 }
+      "gdp": { "value": 303160600, "year": 2025 },
+      "gdpPerCapita": { "value": 8355.67, "year": 2025 }
     },
     "MRT": {
       "population": { "value": 5315065, "year": 2025 },
-      "gdp": { "value": 11679910946, "year": 2025 },
-      "gdpPerCapita": { "value": 2197.51, "year": 2025 }
+      "gdp": { "value": 12358009683, "year": 2025 },
+      "gdpPerCapita": { "value": 2325.09, "year": 2025 }
     },
     "MUS": {
       "population": { "value": 1243741, "year": 2025 },
-      "gdp": { "value": 16157804492, "year": 2025 },
-      "gdpPerCapita": { "value": 12991.29, "year": 2025 }
+      "gdp": { "value": 17616574588, "year": 2025 },
+      "gdpPerCapita": { "value": 14164.18, "year": 2025 }
     },
     "MEX": {
       "population": { "value": 131946900, "year": 2025 },
-      "gdp": { "value": 1832641364776, "year": 2025 },
-      "gdpPerCapita": { "value": 13889.23, "year": 2025 }
+      "gdp": { "value": 1835039399230, "year": 2025 },
+      "gdpPerCapita": { "value": 13907.41, "year": 2025 }
     },
     "FSM": {
       "population": { "value": 113683, "year": 2025 },
-      "gdp": { "value": 501797600, "year": 2025 },
-      "gdpPerCapita": { "value": 4414.01, "year": 2025 }
+      "gdp": { "value": 514520300, "year": 2025 },
+      "gdpPerCapita": { "value": 4525.92, "year": 2025 }
     },
     "MDA": {
-      "population": { "value": 2360527, "year": 2025 },
+      "population": { "value": 2377108, "year": 2025 },
       "gdp": { "value": 20351796275, "year": 2025 },
-      "gdpPerCapita": { "value": 8621.72, "year": 2025 }
+      "gdpPerCapita": { "value": 8561.58, "year": 2025 }
     },
     "MCO": {
       "population": { "value": 38341, "year": 2025 },
-      "gdp": { "value": 11125788838, "year": 2024 },
-      "gdpPerCapita": { "value": 288001.57, "year": 2024 }
+      "gdp": { "value": 11974544304, "year": 2025 },
+      "gdpPerCapita": { "value": 312316.95, "year": 2025 }
     },
     "MNG": {
-      "population": { "value": 3568978, "year": 2025 },
+      "population": { "value": 3572835, "year": 2025 },
       "gdp": { "value": 25369107325, "year": 2025 },
-      "gdpPerCapita": { "value": 7108.23, "year": 2025 }
+      "gdpPerCapita": { "value": 7100.55, "year": 2025 }
     },
     "MNE": {
-      "population": { "value": 623129, "year": 2025 },
-      "gdp": { "value": 9232801465, "year": 2025 },
-      "gdpPerCapita": { "value": 14816.84, "year": 2025 }
+      "population": { "value": 623115, "year": 2025 },
+      "gdp": { "value": 9343898474, "year": 2025 },
+      "gdpPerCapita": { "value": 14995.46, "year": 2025 }
     },
     "MAR": {
       "population": { "value": 38430770, "year": 2025 },
-      "gdp": { "value": 182374250612, "year": 2025 },
-      "gdpPerCapita": { "value": 4672.47, "year": 2025 }
+      "gdp": { "value": 183972813707, "year": 2025 },
+      "gdpPerCapita": { "value": 4713.42, "year": 2025 }
     },
     "MOZ": {
       "population": { "value": 35631653, "year": 2025 },
-      "gdp": { "value": 22337997046, "year": 2025 },
-      "gdpPerCapita": { "value": 626.91, "year": 2025 }
+      "gdp": { "value": 23538139596, "year": 2025 },
+      "gdpPerCapita": { "value": 660.6, "year": 2025 }
     },
     "MMR": {
       "population": { "value": 54850648, "year": 2025 },
-      "gdp": { "value": 81665773810, "year": 2025 },
-      "gdpPerCapita": { "value": 1488.88, "year": 2025 }
+      "gdp": { "value": 84501873571, "year": 2025 },
+      "gdpPerCapita": { "value": 1540.58, "year": 2025 }
     },
     "NAM": {
       "population": { "value": 3092816, "year": 2025 },
@@ -699,14 +699,14 @@
       "gdpPerCapita": { "value": 1535.88, "year": 2025 }
     },
     "NLD": {
-      "population": { "value": 18087633, "year": 2025 },
-      "gdp": { "value": 1332767651100, "year": 2025 },
-      "gdpPerCapita": { "value": 73683.92, "year": 2025 }
+      "population": { "value": 18087118, "year": 2025 },
+      "gdp": { "value": 1322734530825, "year": 2025 },
+      "gdpPerCapita": { "value": 73131.3, "year": 2025 }
     },
     "NCL": {
       "population": { "value": 295333, "year": 2025 },
-      "gdp": { "value": 8548919387, "year": 2024 },
-      "gdpPerCapita": { "value": 29213.19, "year": 2024 }
+      "gdp": { "value": 8643129545, "year": 2025 },
+      "gdpPerCapita": { "value": 29265.71, "year": 2025 }
     },
     "NZL": {
       "population": { "value": 5324700, "year": 2025 },
@@ -715,13 +715,13 @@
     },
     "NIC": {
       "population": { "value": 7007502, "year": 2025 },
-      "gdp": { "value": 22237167113, "year": 2025 },
+      "gdp": { "value": 22237175864, "year": 2025 },
       "gdpPerCapita": { "value": 3173.34, "year": 2025 }
     },
     "NER": {
       "population": { "value": 27917831, "year": 2025 },
-      "gdp": { "value": 21646191388, "year": 2025 },
-      "gdpPerCapita": { "value": 775.35, "year": 2025 }
+      "gdp": { "value": 21229612235, "year": 2025 },
+      "gdpPerCapita": { "value": 760.43, "year": 2025 }
     },
     "NGA": {
       "population": { "value": 237527782, "year": 2025 },
@@ -729,9 +729,9 @@
       "gdpPerCapita": { "value": 1224.25, "year": 2025 }
     },
     "MKD": {
-      "population": { "value": 1820909, "year": 2025 },
-      "gdp": { "value": 19101199817, "year": 2025 },
-      "gdpPerCapita": { "value": 10489.93, "year": 2025 }
+      "population": { "value": 1820509, "year": 2025 },
+      "gdp": { "value": 20222114610, "year": 2025 },
+      "gdpPerCapita": { "value": 11107.95, "year": 2025 }
     },
     "MNP": {
       "population": { "value": 43541, "year": 2025 },
@@ -745,28 +745,28 @@
     },
     "OMN": {
       "population": { "value": 5494691, "year": 2025 },
-      "gdp": { "value": 109604780696, "year": 2025 },
-      "gdpPerCapita": { "value": 19947.4, "year": 2025 }
+      "gdp": { "value": 109726984321, "year": 2025 },
+      "gdpPerCapita": { "value": 19969.64, "year": 2025 }
     },
     "PAK": {
       "population": { "value": 255219554, "year": 2025 },
-      "gdp": { "value": 407307214476, "year": 2025 },
-      "gdpPerCapita": { "value": 1595.91, "year": 2025 }
+      "gdp": { "value": 408629049469, "year": 2025 },
+      "gdpPerCapita": { "value": 1601.09, "year": 2025 }
     },
     "PLW": {
       "population": { "value": 17663, "year": 2025 },
-      "gdp": { "value": 345000000, "year": 2025 },
-      "gdpPerCapita": { "value": 19532.36, "year": 2025 }
+      "gdp": { "value": 351677063, "year": 2025 },
+      "gdpPerCapita": { "value": 19910.38, "year": 2025 }
     },
     "PAN": {
       "population": { "value": 4571189, "year": 2025 },
-      "gdp": { "value": 90462600000, "year": 2025 },
-      "gdpPerCapita": { "value": 19789.73, "year": 2025 }
+      "gdp": { "value": 90698788153, "year": 2025 },
+      "gdpPerCapita": { "value": 19841.4, "year": 2025 }
     },
     "PNG": {
       "population": { "value": 10762817, "year": 2025 },
-      "gdp": { "value": 32498658654, "year": 2025 },
-      "gdpPerCapita": { "value": 3019.53, "year": 2025 }
+      "gdp": { "value": 33105616141, "year": 2025 },
+      "gdpPerCapita": { "value": 3075.92, "year": 2025 }
     },
     "PRY": {
       "population": { "value": 7013078, "year": 2025 },
@@ -780,18 +780,18 @@
     },
     "PHL": {
       "population": { "value": 116786962, "year": 2025 },
-      "gdp": { "value": 487086123720, "year": 2025 },
+      "gdp": { "value": 487086127339, "year": 2025 },
       "gdpPerCapita": { "value": 4170.72, "year": 2025 }
     },
     "POL": {
-      "population": { "value": 36435861, "year": 2025 },
-      "gdp": { "value": 1035491784197, "year": 2025 },
-      "gdpPerCapita": { "value": 28419.58, "year": 2025 }
+      "population": { "value": 36415130, "year": 2025 },
+      "gdp": { "value": 1041178199053, "year": 2025 },
+      "gdpPerCapita": { "value": 28591.91, "year": 2025 }
     },
     "PRT": {
-      "population": { "value": 10804871, "year": 2025 },
-      "gdp": { "value": 346639825142, "year": 2025 },
-      "gdpPerCapita": { "value": 32081.81, "year": 2025 }
+      "population": { "value": 11405627, "year": 2025 },
+      "gdp": { "value": 348643001618, "year": 2025 },
+      "gdpPerCapita": { "value": 30567.63, "year": 2025 }
     },
     "PRI": {
       "population": { "value": 3184835, "year": 2025 },
@@ -799,14 +799,14 @@
       "gdpPerCapita": { "value": 40620.15, "year": 2025 }
     },
     "QAT": {
-      "population": { "value": 2972215, "year": 2025 },
-      "gdp": { "value": 215559615385, "year": 2025 },
-      "gdpPerCapita": { "value": 72524.91, "year": 2025 }
+      "population": { "value": 2873401, "year": 2025 },
+      "gdp": { "value": 215559590920, "year": 2025 },
+      "gdpPerCapita": { "value": 75018.97, "year": 2025 }
     },
     "ROU": {
-      "population": { "value": 19020271, "year": 2025 },
-      "gdp": { "value": 428677977855, "year": 2025 },
-      "gdpPerCapita": { "value": 22537.95, "year": 2025 }
+      "population": { "value": 19042237, "year": 2025 },
+      "gdp": { "value": 431700170005, "year": 2025 },
+      "gdpPerCapita": { "value": 22670.66, "year": 2025 }
     },
     "RUS": {
       "population": { "value": 143513328, "year": 2025 },
@@ -815,7 +815,7 @@
     },
     "RWA": {
       "population": { "value": 14569341, "year": 2025 },
-      "gdp": { "value": 16372132990, "year": 2025 },
+      "gdp": { "value": 16372132985, "year": 2025 },
       "gdpPerCapita": { "value": 1123.74, "year": 2025 }
     },
     "WSM": {
@@ -830,23 +830,23 @@
     },
     "STP": {
       "population": { "value": 240254, "year": 2025 },
-      "gdp": { "value": 981293587, "year": 2025 },
-      "gdpPerCapita": { "value": 4084.4, "year": 2025 }
+      "gdp": { "value": 971563701, "year": 2025 },
+      "gdpPerCapita": { "value": 4043.9, "year": 2025 }
     },
     "SAU": {
       "population": { "value": 36973555, "year": 2025 },
-      "gdp": { "value": 1276942933333, "year": 2025 },
-      "gdpPerCapita": { "value": 34536.66, "year": 2025 }
+      "gdp": { "value": 1273554666667, "year": 2025 },
+      "gdpPerCapita": { "value": 34445.02, "year": 2025 }
     },
     "SEN": {
       "population": { "value": 18931966, "year": 2025 },
-      "gdp": { "value": 37006536238, "year": 2025 },
-      "gdpPerCapita": { "value": 1954.71, "year": 2025 }
+      "gdp": { "value": 42486288398, "year": 2025 },
+      "gdpPerCapita": { "value": 2244.16, "year": 2025 }
     },
     "SRB": {
-      "population": { "value": 6549143, "year": 2025 },
-      "gdp": { "value": 99953324473, "year": 2025 },
-      "gdpPerCapita": { "value": 15262.05, "year": 2025 }
+      "population": { "value": 6549901, "year": 2025 },
+      "gdp": { "value": 101547466035, "year": 2025 },
+      "gdpPerCapita": { "value": 15503.66, "year": 2025 }
     },
     "SYC": {
       "population": { "value": 122730, "year": 2025 },
@@ -865,18 +865,18 @@
     },
     "SXM": {
       "population": { "value": 43923, "year": 2025 },
-      "gdp": { "value": 1887728480, "year": 2025 },
-      "gdpPerCapita": { "value": 42978.13, "year": 2025 }
+      "gdp": { "value": 1894919827, "year": 2025 },
+      "gdpPerCapita": { "value": 43141.86, "year": 2025 }
     },
     "SVK": {
-      "population": { "value": 5413813, "year": 2025 },
+      "population": { "value": 5414429, "year": 2025 },
       "gdp": { "value": 154530066507, "year": 2025 },
-      "gdpPerCapita": { "value": 28543.67, "year": 2025 }
+      "gdpPerCapita": { "value": 28540.42, "year": 2025 }
     },
     "SVN": {
-      "population": { "value": 2130986, "year": 2025 },
-      "gdp": { "value": 79648204979, "year": 2025 },
-      "gdpPerCapita": { "value": 37376.22, "year": 2025 }
+      "population": { "value": 2132979, "year": 2025 },
+      "gdp": { "value": 80421666007, "year": 2025 },
+      "gdpPerCapita": { "value": 37703.92, "year": 2025 }
     },
     "SLB": {
       "population": { "value": 838645, "year": 2025 },
@@ -885,13 +885,13 @@
     },
     "SOM": {
       "population": { "value": 19654739, "year": 2025 },
-      "gdp": { "value": 12995200000, "year": 2025 },
-      "gdpPerCapita": { "value": 661.17, "year": 2025 }
+      "gdp": { "value": 13234000000, "year": 2025 },
+      "gdpPerCapita": { "value": 673.32, "year": 2025 }
     },
     "ZAF": {
       "population": { "value": 64747319, "year": 2025 },
-      "gdp": { "value": 427184325997, "year": 2025 },
-      "gdpPerCapita": { "value": 6597.71, "year": 2025 }
+      "gdp": { "value": 449658292724, "year": 2025 },
+      "gdpPerCapita": { "value": 6944.82, "year": 2025 }
     },
     "SSD": {
       "population": { "value": 12188788, "year": 2025 },
@@ -899,24 +899,24 @@
       "gdpPerCapita": { "value": 1080.15, "year": 2015 }
     },
     "ESP": {
-      "population": { "value": 49355143, "year": 2025 },
-      "gdp": { "value": 1906453309986, "year": 2025 },
-      "gdpPerCapita": { "value": 38627.25, "year": 2025 }
+      "population": { "value": 49359198, "year": 2025 },
+      "gdp": { "value": 1909685061758, "year": 2025 },
+      "gdpPerCapita": { "value": 38689.55, "year": 2025 }
     },
     "LKA": {
       "population": { "value": 21756000, "year": 2025 },
-      "gdp": { "value": 108825231671, "year": 2025 },
+      "gdp": { "value": 108825231841, "year": 2025 },
       "gdpPerCapita": { "value": 5002.08, "year": 2025 }
     },
     "KNA": {
       "population": { "value": 46922, "year": 2025 },
-      "gdp": { "value": 1183514815, "year": 2025 },
-      "gdpPerCapita": { "value": 25223.03, "year": 2025 }
+      "gdp": { "value": 1173518519, "year": 2025 },
+      "gdpPerCapita": { "value": 25009.99, "year": 2025 }
     },
     "LCA": {
       "population": { "value": 180149, "year": 2025 },
-      "gdp": { "value": 2656444444, "year": 2025 },
-      "gdpPerCapita": { "value": 14745.82, "year": 2025 }
+      "gdp": { "value": 2656448148, "year": 2025 },
+      "gdpPerCapita": { "value": 14745.84, "year": 2025 }
     },
     "MAF": {
       "population": { "value": 24941, "year": 2025 },
@@ -925,8 +925,8 @@
     },
     "VCT": {
       "population": { "value": 99924, "year": 2025 },
-      "gdp": { "value": 1255222222, "year": 2025 },
-      "gdpPerCapita": { "value": 12561.77, "year": 2025 }
+      "gdp": { "value": 1195514815, "year": 2025 },
+      "gdpPerCapita": { "value": 11964.24, "year": 2025 }
     },
     "SDN": {
       "population": { "value": 51662147, "year": 2025 },
@@ -935,21 +935,21 @@
     },
     "SUR": {
       "population": { "value": 639850, "year": 2025 },
-      "gdp": { "value": 4523657797, "year": 2025 },
-      "gdpPerCapita": { "value": 7069.87, "year": 2025 }
+      "gdp": { "value": 4745177947, "year": 2025 },
+      "gdpPerCapita": { "value": 7416.08, "year": 2025 }
     },
     "SWE": {
       "population": { "value": 10596620, "year": 2025 },
-      "gdp": { "value": 668998664082, "year": 2025 },
-      "gdpPerCapita": { "value": 63133.21, "year": 2025 }
+      "gdp": { "value": 676540484618, "year": 2025 },
+      "gdpPerCapita": { "value": 63844.93, "year": 2025 }
     },
     "CHE": {
-      "population": { "value": 9092436, "year": 2025 },
+      "population": { "value": 9087659, "year": 2025 },
       "gdp": { "value": 1043529899251, "year": 2025 },
-      "gdpPerCapita": { "value": 114769.01, "year": 2025 }
+      "gdpPerCapita": { "value": 114829.34, "year": 2025 }
     },
     "SYR": {
-      "population": { "value": 25620427, "year": 2025 },
+      "population": { "value": 25731836, "year": 2025 },
       "gdp": { "value": 23737634644, "year": 2022 },
       "gdpPerCapita": { "value": 1056.78, "year": 2022 }
     },
@@ -960,18 +960,18 @@
     },
     "TZA": {
       "population": { "value": 70545865, "year": 2025 },
-      "gdp": { "value": 90143496090, "year": 2025 },
+      "gdp": { "value": 95897488050, "year": 2025 },
       "gdpPerCapita": { "value": 1318.82, "year": 2025 }
     },
     "THA": {
       "population": { "value": 71619863, "year": 2025 },
-      "gdp": { "value": 577009981112, "year": 2025 },
-      "gdpPerCapita": { "value": 8056.56, "year": 2025 }
+      "gdp": { "value": 576949980155, "year": 2025 },
+      "gdpPerCapita": { "value": 8055.73, "year": 2025 }
     },
     "TLS": {
       "population": { "value": 1418517, "year": 2025 },
-      "gdp": { "value": 1902180258, "year": 2025 },
-      "gdpPerCapita": { "value": 1340.96, "year": 2025 }
+      "gdp": { "value": 2000599600, "year": 2025 },
+      "gdpPerCapita": { "value": 1410.35, "year": 2025 }
     },
     "TGO": {
       "population": { "value": 8591626, "year": 2025 },
@@ -980,23 +980,23 @@
     },
     "TON": {
       "population": { "value": 103742, "year": 2025 },
-      "gdp": { "value": 679218219, "year": 2025 },
-      "gdpPerCapita": { "value": 6547.19, "year": 2025 }
+      "gdp": { "value": 683971012, "year": 2025 },
+      "gdpPerCapita": { "value": 6593, "year": 2025 }
     },
     "TTO": {
       "population": { "value": 1367764, "year": 2025 },
-      "gdp": { "value": 25942749718, "year": 2025 },
-      "gdpPerCapita": { "value": 18967.27, "year": 2025 }
+      "gdp": { "value": 25925646607, "year": 2025 },
+      "gdpPerCapita": { "value": 18954.77, "year": 2025 }
     },
     "TUN": {
       "population": { "value": 12348573, "year": 2025 },
-      "gdp": { "value": 57502836548, "year": 2025 },
-      "gdpPerCapita": { "value": 4656.64, "year": 2025 }
+      "gdp": { "value": 57278949476, "year": 2025 },
+      "gdpPerCapita": { "value": 4638.51, "year": 2025 }
     },
     "TUR": {
       "population": { "value": 85878556, "year": 2025 },
-      "gdp": { "value": 1597293229287, "year": 2025 },
-      "gdpPerCapita": { "value": 18599.44, "year": 2025 }
+      "gdp": { "value": 1602859554620, "year": 2025 },
+      "gdpPerCapita": { "value": 18664.26, "year": 2025 }
     },
     "TKM": {
       "population": { "value": 7618847, "year": 2025 },
@@ -1005,17 +1005,17 @@
     },
     "TCA": {
       "population": { "value": 46855, "year": 2025 },
-      "gdp": { "value": 1745378000, "year": 2024 },
-      "gdpPerCapita": { "value": 37506.78, "year": 2024 }
+      "gdp": { "value": 1839400000, "year": 2025 },
+      "gdpPerCapita": { "value": 39257.28, "year": 2025 }
     },
     "TUV": {
       "population": { "value": 9492, "year": 2025 },
-      "gdp": { "value": 57345435, "year": 2025 },
-      "gdpPerCapita": { "value": 6041.45, "year": 2025 }
+      "gdp": { "value": 70232049, "year": 2025 },
+      "gdpPerCapita": { "value": 7399.08, "year": 2025 }
     },
     "UGA": {
       "population": { "value": 51384894, "year": 2025 },
-      "gdp": { "value": 61985829288, "year": 2025 },
+      "gdp": { "value": 61985829290, "year": 2025 },
       "gdpPerCapita": { "value": 1206.3, "year": 2025 }
     },
     "UKR": {
@@ -1025,13 +1025,13 @@
     },
     "ARE": {
       "population": { "value": 11513149, "year": 2025 },
-      "gdp": { "value": 552324919096, "year": 2024 },
-      "gdpPerCapita": { "value": 50273.51, "year": 2024 }
+      "gdp": { "value": 614398363861, "year": 2025 },
+      "gdpPerCapita": { "value": 53364.93, "year": 2025 }
     },
     "GBR": {
-      "population": { "value": 69487000, "year": 2025 },
-      "gdp": { "value": 4002587541846, "year": 2025 },
-      "gdpPerCapita": { "value": 57601.96, "year": 2025 }
+      "population": { "value": 69502000, "year": 2025 },
+      "gdp": { "value": 4008819486937, "year": 2025 },
+      "gdpPerCapita": { "value": 57679.2, "year": 2025 }
     },
     "USA": {
       "population": { "value": 341784857, "year": 2025 },
@@ -1040,18 +1040,18 @@
     },
     "URY": {
       "population": { "value": 3384688, "year": 2025 },
-      "gdp": { "value": 85347696278, "year": 2025 },
-      "gdpPerCapita": { "value": 25215.82, "year": 2025 }
+      "gdp": { "value": 85346772166, "year": 2025 },
+      "gdpPerCapita": { "value": 25215.55, "year": 2025 }
     },
     "UZB": {
       "population": { "value": 37053428, "year": 2025 },
-      "gdp": { "value": 147038081129, "year": 2025 },
-      "gdpPerCapita": { "value": 3968.27, "year": 2025 }
+      "gdp": { "value": 169071621508, "year": 2025 },
+      "gdpPerCapita": { "value": 4562.91, "year": 2025 }
     },
     "VUT": {
       "population": { "value": 335169, "year": 2025 },
-      "gdp": { "value": 1353658841, "year": 2025 },
-      "gdpPerCapita": { "value": 4038.74, "year": 2025 }
+      "gdp": { "value": 1343602743, "year": 2025 },
+      "gdpPerCapita": { "value": 4008.73, "year": 2025 }
     },
     "VEN": {
       "population": { "value": 28516896, "year": 2025 },
@@ -1060,7 +1060,7 @@
     },
     "VNM": {
       "population": { "value": 101598527, "year": 2025 },
-      "gdp": { "value": 514697215165, "year": 2025 },
+      "gdp": { "value": 514697215172, "year": 2025 },
       "gdpPerCapita": { "value": 5065.99, "year": 2025 }
     },
     "VIR": {
@@ -1080,13 +1080,13 @@
     },
     "ZMB": {
       "population": { "value": 21913874, "year": 2025 },
-      "gdp": { "value": 28879806220, "year": 2025 },
-      "gdpPerCapita": { "value": 1317.88, "year": 2025 }
+      "gdp": { "value": 31278084482, "year": 2025 },
+      "gdpPerCapita": { "value": 1427.32, "year": 2025 }
     },
     "ZWE": {
       "population": { "value": 16950795, "year": 2025 },
-      "gdp": { "value": 51215643906, "year": 2025 },
-      "gdpPerCapita": { "value": 3021.43, "year": 2025 }
+      "gdp": { "value": 48763723498, "year": 2025 },
+      "gdpPerCapita": { "value": 2876.78, "year": 2025 }
     }
   }
 }
